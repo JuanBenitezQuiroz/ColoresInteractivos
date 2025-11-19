@@ -1,0 +1,119 @@
+body, html {
+  
+  height: 100%;
+  margin: 0 auto;
+  background: linear-gradient(to bottom, darksalmon, rgb(213, 136, 199));
+  font-family: Arial;
+ 
+}
+
+h1, h2, p {
+    text-align: center;
+}
+ 
+
+span {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+h1 {
+  color: white;
+  font-size: 300%;
+}
+
+p {
+  color: white;
+  font-family: Cambria;
+  margin: 40px;
+  
+}
+
+
+
+span {
+    font-weight: bold;      /* Hace el texto en negrita */
+    cursor: pointer;        /* Cambia el cursor a "mano" */
+    transition: 2.s;       /* Suaviza el cambio en hover */
+}
+
+span:hover {
+    color: white;          /* Cambia el color al pasar el mouse */
+    text-decoration: underline; /* Línea debajo opcional */
+}
+
+
+
+#red {
+  color: white;
+}
+
+#purple {
+  color: white;
+}
+
+#pink {
+  color: white;
+}
+
+#blue {
+  color: white;
+}
+
+#yellow {
+  color: white;
+}
+
+#green {
+  color: white;
+}
+
+.button {
+ padding: 20px;
+ margin: 20px;
+ border-radius: 50%;
+ border: 100px;
+ background-color: white;
+ justify-content: center ;
+
+}
+
+#alerts {
+  text-align: center;
+}
+
+
+
+/*MENSAJE OCULTO - BONUS*/
+/* Oculta el mensaje al inicio */
+
+#bonus_section {
+  margin: 20px;
+}
+
+#revelar {
+    color: #007BFF;     /* Azul */
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#revelar:hover {
+    color: #3ba9ff;
+}
+.oculto {
+    display: none;
+}
+
+/* Animación de resaltado */
+@keyframes resaltar {
+    0%   { background-color: rgb(0, 4, 255); }
+    100% { background-color: transparent; }
+  
+}
+
+/* Cuando el mensaje aparece, se anima */
+.mostrar {
+    display: block;
+    animation: resaltar 10s ease-out;
+}

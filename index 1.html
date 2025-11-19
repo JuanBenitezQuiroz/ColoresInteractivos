@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- ============================
+        Metadatos Modernos (2025)
+  ============================= -->
+
+    <meta charset="UTF-8">
+
+    <!-- Ajusta el tamaño del contenido en móviles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO básico -->
+    <meta name="description"
+        content="Práctica de interacción con HTML, CSS y JavaScript: uso de alert(), console.log(), eventos onclick y manipulación del DOM.">
+
+    <!-- Palabras clave para indexación en buscadores -->
+    <meta name="keywords" content="HTML, CSS, JavaScript, DOM, onclick, alert, console.log, desarrollo web, juniors">
+
+    <!-- Autor del documento -->
+    <meta name="Front Loopers" content="Colores Interactivos">
+
+    <!-- Buenas prácticas para motores modernos (Chrome, Safari, Edge) -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- Control de color para navegadores móviles -->
+    <meta name="theme-color" content="#0056ff">
+
+    <!-- Metadatos para compartir en redes sociales 
+    <meta property="og:title" content="Interacción con HTML + CSS + JavaScript">
+    <meta property="og:description"
+        content="Página demostrativa para aprender eventos, funciones básicas de JS y manipulación del DOM.">
+    <meta property="og:type" content="website"> -->
+
+    <!-- Favicon opcional -->
+    <link rel="icon" href="./favicon.png" type="image/png">
+
+    <!-- Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@438&display=swap" rel="stylesheet">
+
+    <!-- Enlaces a estilos y scripts -->
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+
+
+    <title>Interacción Colores</title>
+    
+</head>
+
+
+<!-- - `<!DOCTYPE html>` - OK
+- `<meta charset="UTF-8">` - OK
+- `<meta name="viewport">` - ok
+- meta descripción - OK
+- meta keywords - OK
+- meta author - OK
+- OpenGraph básico - OK
+- conexión a CSS y JS con `<link>` y `<script defer>` - OK
+- título de la página -->
+
+<body>
+    <!-- Titulos -->
+    <section id="title_section">
+        <h1>Colores Favoritos del Equipo Front Loopers</h1>
+    </section>
+
+    <!-- Parrafos -->
+    <section id="names_section">
+        <p>Me llamo Jota y me gusta el color <span id="purple">morado</span>.</p>
+        <p>Me llamo Noe y me gusta el color <span id="pink">rosado</span>.</p>
+        <p>Me llamo Made y me gusta el color <span id="blue">azules</span>.</p>  
+        <p>Me llamo Fran y me gusta el color <span id="yellow">amarillo</span>.</p>
+        <p>Me llamo Oscar y me gusta el color <span id="green">verde</span>.</p>
+        <p>Me llamo SauloTaurus y me gusta el color <span id="red">rojo</span>.</p>
+    </section>
+
+    <section id="bonus_section">
+        <p>
+        Haz clic  <span id="revelar">AQUI</span> para ver un mensaje oculto.
+        </p>
+
+<p id="mensaje" class="oculto">
+    🎉 ¡Sorpresa! Este mensaje estaba oculto.
+</p>
+    </section>
+
+    <!-- Botones -->
+    <div id="alerts">
+    <button class="button" onclick="showAlert()">Mostrar alerta</button>
+    <button class="button" onclick="logMessage()">Imprimir mensaje</button>
+    </div>
+
+</body>
+
+</html>
